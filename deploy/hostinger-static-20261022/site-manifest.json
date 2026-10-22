@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "approvedArtifact": "cpa-link-20261022/00-site-completo-hostinger.zip",
+  "approvedArtifactSha256": "c1aea21ea0d274b00941a67d05faf79fc490f782e0d93a011292d8aa64bdcd0b",
+  "fileCount": 57,
+  "totalBytes": 18472270,
+  "files": [
+    {
+      "path": "assets/etica-20261008/infantil-correndo-grupo-DD3ELso2.webp",
+      "bytes": 674112,
+      "sha256": "7b90aa393f2f1666197879972065ab43bd4faafcdce20f9149a25fa450aa9b08"
+    },
+    {
+      "path": "assets/etica-20261008/infantil-correndo-proximo-DTGIsTSf.webp",
+      "bytes": 226936,
+      "sha256": "ba2e51d8689ec28109f67373530bada4a414742375afbfe342677785f1ce7637"
+    },
+    {
+      "path": "assets/etica-20261008/main-Bdq2OKXh.js",
+      "bytes": 233669,
+      "sha256": "625be0639abdb3e523da1d4f7be8044ac980edb37e5c6944862d9bfc399c4014"
+    },
+    {
+      "path": "assets/etica-20261008/main-DF3dldyZ.css",
+      "bytes": 34288,
+      "sha256": "6d653ecdebd6ac2da23ef8915716993357533e808cc14703a9b9e931a38afae2"
+    },
+    {
+      "path": "assets/etica-20261008/main-DKkNwFYi.js",
+      "bytes": 233638,
+      "sha256": "22009e565794cbf2318394bb94ee7355b09cf34818ee75a36e3283251992f73e"
+    },
+    {
+      "path": "colegio-etica-sao-carlos-logo.png",
+      "bytes": 138953,
+      "sha256": "c85521fea7cefb70b78be647bb497d468b4fd6762d50cad73d9db5f53e767166"
+    },
+    {
+      "path": "favicon-colegio-etica.png",
+      "bytes": 36765,
+      "sha256": "922bf33a53fe7d7c5ef09071a006a73c17dc51c5b9083cdc10ce1b0f21958a87"
+    },
+    {
+      "path": "favicon.ico",
+      "bytes": 270622,
+      "sha256": "a6674d36f2c009e488a798101102b7dc0145694948bef3e5d0595062602e15da"
+    },
+    {
+      "path": "fonts/Anton-OFL.txt",
+      "bytes": 4484,
+      "sha256": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4"
+    },
+    {
+      "path": "fonts/anton-regular.ttf",
+      "bytes": 130324,
+      "sha256": "fd9301f2837c99df2be07cc7f0be66e9470f5354d8fcf1606027c67fcd637a53"
+    },
+    {
+      "path": "galerias/ajustes-20261006/fundamental-corredor-convivencia.jpg",
+      "bytes": 184664,
+      "sha256": "8c81776f3c7a475167eb186c6eb2205bfa5abe52704027ed2fdade752528a656"
+    },
+    {
+      "path": "galerias/ajustes-20261006/fundamental-corredor-salas.jpg",
+      "bytes": 175645,
+      "sha256": "9326a4c4cb7a080da3447549b0e4b57ac455269e2dedfaf823651b492ea4b405"
+    },
+    {
+      "path": "galerias/ajustes-20261006/fundamental-quadra.jpg",
+      "bytes": 282995,
+      "sha256": "3597e5178efd693b0a896bc5649612da829c843db10808ee7e4a26a45d9510c6"
+    },
+    {
+      "path": "galerias/ajustes-20261006/fundamental-sala-artes.jpg",
+      "bytes": 263970,
+      "sha256": "d9d7843830aa6cf77ad15b621c216c1d9d070300d04b291b1f5963fc8e2c26c6"
+    },
+    {
+      "path": "galerias/ajustes-20261006/infantil-estimulos-bercario.jpg",
+      "bytes": 121034,
+      "sha256": "afda49d83f79053b1f587b4b6d1269d5fc951a5225d1118eff82ada6aca76d7a"
+    },
+    {
+      "path": "galerias/ajustes-20261006/infantil-gramado.jpg",
+      "bytes": 359947,
+      "sha256": "4069fdc6eb1a132d0cbba22a4a9a622553bac56a25d6eb958ead82d436dc660f"
+    },
+    {
+      "path": "galerias/ajustes-20261006/infantil-parque-bercario.jpg",
+      "bytes": 316922,
+      "sha256": "9da1f788ad6c08a3c9992000913c2d8fb591f571be2ec90b9379ee2f51d7afd9"
+    },
+    {
+      "path": "galerias/ajustes-20261006/infantil-parque-coberto.jpg",
+      "bytes": 297820,
+      "sha256": "f87bb54f99230456bef344e22ac3c0dc4eab6f0f87e0abe46922bad512e15246"
+    },
+    {
+      "path": "galerias/ajustes-20261006/infantil-parque-maternal.jpg",
+      "bytes": 330154,
+      "sha256": "2d726ded9beaf279c218d32384b439ea9c8dd049624161d46f897e7d2d45a5b9"
+    },
+    {
+      "path": "galerias/ajustes-20261006/infantil-patio-coberto.jpg",
+      "bytes": 247705,
+      "sha256": "d8b186aef8962295255894aed77e58da378e9debea78e230f8b9673059b82429"
+    },
+    {
+      "path": "galerias/ajustes-20261006/infantil-patio-maternal.jpg",
+      "bytes": 39047,
+      "sha256": "e77e50e229cccea0d3df1bdd005d64d4e1ec242ab8bd671f1360ad2675b7d994"
+    },
+    {
+      "path": "galerias/fundamental/mural/foto-01.jpg",
+      "bytes": 652528,
+      "sha256": "530841f23c1d7f7895e3a079e1da2862c2b0bfe656c418275fdf05d5e4848928"
+    },
+    {
+      "path": "galerias/fundamental/mural/foto-02.jpg",
+      "bytes": 477530,
+      "sha256": "0c57d65136a1864719dc9bd09eae46a61fe988cec3c269f16cf9abc4fab2abb8"
+    },
+    {
+      "path": "galerias/fundamental/mural/foto-04.jpg",
+      "bytes": 618082,
+      "sha256": "3e47ba35000d31a1e060299faff07a34fdbacc732cce58c26e14f6ece10e0215"
+    },
+    {
+      "path": "galerias/fundamental/mural/foto-05.jpg",
+      "bytes": 323313,
+      "sha256": "7c9d1e3f53e9f1798a9784e071caf6ebfa860786deaa8c19d51ec5d5011f4ef0"
+    },
+    {
+      "path": "galerias/fundamental/mural/foto-06.jpg",
+      "bytes": 391106,
+      "sha256": "34e7732911065bd85456de5e2a70c7d97fd53841365aacd87c25a936908035f3"
+    },
+    {
+      "path": "galerias/fundamental/mural/foto-09.jpg",
+      "bytes": 523697,
+      "sha256": "6645f7f93c5853ff08603247a8ef50a8c81f2e2a50b5d1b9ac48cfd4dad6a7b2"
+    },
+    {
+      "path": "galerias/fundamental/mural/foto-11.jpg",
+      "bytes": 383204,
+      "sha256": "9795c05e2cfebf751e4fff3a2a54a31f5d9b7ae020d408cb33089cafbb25b244"
+    },
+    {
+      "path": "galerias/fundamental/mural/foto-12.jpg",
+      "bytes": 679626,
+      "sha256": "3d449eb9d7e9b3d6f2eeb23d3b55cc2c70ac354d52f0f830ded94cb5710d7200"
+    },
+    {
+      "path": "galerias/fundamental/mural/foto-13.jpg",
+      "bytes": 345539,
+      "sha256": "da7d461f17c1274d7e87cc2efbf3947f97baed34e997567edd2c87545e3d3291"
+    },
+    {
+      "path": "galerias/fundamental/mural/foto-14.jpg",
+      "bytes": 313817,
+      "sha256": "2398290a16590b85542a4eca9905c2d0ae903803695ff01f548af4b4f59e1218"
+    },
+    {
+      "path": "galerias/fundamental/mural/foto-15.jpg",
+      "bytes": 469580,
+      "sha256": "65e6c59223a3727e85731424f4181c777c5fb7807a1550e493130a5b7a454b8b"
+    },
+    {
+      "path": "galerias/fundamental/mural/foto-16.jpg",
+      "bytes": 253310,
+      "sha256": "75e59be8795202d62ebab3629ecd93dbf6065829979051d667ff5dd9c6124da1"
+    },
+    {
+      "path": "galerias/fundamental/mural/foto-19.jpg",
+      "bytes": 308482,
+      "sha256": "a1b0cd7deec148f82e0052abb4bc37e1513d8232d3d40f7f1ce40f61e928b5e7"
+    },
+    {
+      "path": "galerias/infantil/mural/foto-01.jpg",
+      "bytes": 725265,
+      "sha256": "668c747c87d6112409a28a52fe74c6c605c7284cbfb14381ec97c01cfbe05492"
+    },
+    {
+      "path": "galerias/infantil/mural/foto-02.jpg",
+      "bytes": 732515,
+      "sha256": "c8f850e58fe04641661ef1a0fcfe197274749c21008e3fe52f6ba2780c5de8c0"
+    },
+    {
+      "path": "galerias/infantil/mural/foto-03.jpg",
+      "bytes": 719049,
+      "sha256": "ac62620ed61f8be48f1dbdf127fbde10335dd992c0f23192c7a71c24b4df67dd"
+    },
+    {
+      "path": "galerias/infantil/mural/foto-04.jpg",
+      "bytes": 477480,
+      "sha256": "e658d1b05d907f5d706cba957a4722cf1352884c4148a6ffa565abadd7318fd1"
+    },
+    {
+      "path": "galerias/infantil/mural/foto-07.jpg",
+      "bytes": 233823,
+      "sha256": "27f1d7c504d3c41cebcf72887a91f857b19c059ee136c268bcf2922305e0b9e1"
+    },
+    {
+      "path": "galerias/infantil/mural/foto-09.jpg",
+      "bytes": 236067,
+      "sha256": "5f748e290e5844608c12b36720bc5d5f48c639a463730dbe3842a444f10f46e9"
+    },
+    {
+      "path": "galerias/infantil/mural/foto-10.jpg",
+      "bytes": 257423,
+      "sha256": "2be1cc4ceadfc4c6e3563946ddd16cf3645267fe25339b14500be9c990edc318"
+    },
+    {
+      "path": "galerias/infantil/mural/foto-11.jpg",
+      "bytes": 218582,
+      "sha256": "d301359320ba138c1e5e9cec609bfa43bf4410a3f6f098166eac61cac19ede26"
+    },
+    {
+      "path": "galerias/infantil/mural/foto-12.jpg",
+      "bytes": 260574,
+      "sha256": "00e0e4c55de747e9c828cb006774045f25f577909f5b18b4e1da15b97d596222"
+    },
+    {
+      "path": "galerias/infantil/mural/foto-13.jpg",
+      "bytes": 524098,
+      "sha256": "b2ec6c9483eb5b062db1c58090c9b953c4607b9da7c1c972f6c48bd7ece4f81d"
+    },
+    {
+      "path": "galerias/infantil/mural/foto-14.jpg",
+      "bytes": 295510,
+      "sha256": "b7c48261a7a04e5cc89d763257624a87d57b6b4640f3f628102ab9442358bdab"
+    },
+    {
+      "path": "galerias/infantil/mural/foto-15.jpg",
+      "bytes": 276071,
+      "sha256": "d9005c4e19809b44bf774736f91e0008686ea7df51a623b37d788d9147813206"
+    },
+    {
+      "path": "galerias/infantil/mural/foto-16.jpg",
+      "bytes": 328380,
+      "sha256": "7ac43e48e89d22835d9b4128f3a24c90d90603435f762bd7f222aadbaf336d68"
+    },
+    {
+      "path": "galerias/infantil/mural/foto-17.jpg",
+      "bytes": 318138,
+      "sha256": "10986eb04475c05569be6b6b7d30be3b741a6bda8cfa3adaa085aea53d344dfb"
+    },
+    {
+      "path": "galerias/infantil/mural/foto-18.jpg",
+      "bytes": 394370,
+      "sha256": "4fddcf9bbe7494cabcb06b40e4ac29d99e91c0386f119c01de07d5bcc1992d7b"
+    },
+    {
+      "path": "galerias/infantil/mural/foto-19.jpg",
+      "bytes": 279686,
+      "sha256": "87031f5b66bb8ed506de25aacdff78c31e4f107f1874dfbfe2d9ae228354d967"
+    },
+    {
+      "path": "galerias/infantil/mural/foto-20.jpg",
+      "bytes": 227006,
+      "sha256": "8661968987f61910d68b66abe45f6e58be6bba238c1897aba95335fff12fa088"
+    },
+    {
+      "path": "hero-etica.jpg",
+      "bytes": 934161,
+      "sha256": "fb28ed33dd2ec3f171b6c5d93f81bc9d4724455afcba2cc0edab804c86f1567e"
+    },
+    {
+      "path": "index.html",
+      "bytes": 27882,
+      "sha256": "3aefe2c4d148a4c376699901e6592abac77095e76a653342b20206dd3bcd68bf"
+    },
+    {
+      "path": "professor-aluno.jpg",
+      "bytes": 261796,
+      "sha256": "6d471ef43f966612b59f4a4f9f1afa2ebef29a6ea0adbb60ee32daffab81ee2c"
+    },
+    {
+      "path": "professora-aluna.jpg",
+      "bytes": 372521,
+      "sha256": "27ec1df7dc995956da3df63c6e3d52753f18f84e8e0f4fe5018ac49327e1e063"
+    },
+    {
+      "path": "unidades/educacao-infantil/index.html",
+      "bytes": 15351,
+      "sha256": "71069b199c53adcb19f1e6b25e9d3361238634852100079e0a419270528f6267"
+    },
+    {
+      "path": "unidades/ensino-fundamental/index.html",
+      "bytes": 13014,
+      "sha256": "987096e1c5f277f5f10dfaa5ff4ea72634f06fb72f5437f14898601da02715fb"
+    }
+  ]
+}

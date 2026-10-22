@@ -1,0 +1,13 @@
+{
+  "name": "colegio-etica-hostinger-static-20261022",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Adaptador de build por copia do site estatico aprovado, sem servidor ou recompilacao.",
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  }
+}
